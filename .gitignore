@@ -3,3 +3,6 @@ __pycache__/
 .pytest_cache/
 data/
 state.json
+esphome/config/common/wifinordkorea.yaml
+esphome/config/secrets.yaml
+**/.esphome/

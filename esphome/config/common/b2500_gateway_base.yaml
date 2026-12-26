@@ -1,6 +1,20 @@
+substitutions:
+  b2500_proxy_host: "10.13.37.20"
+  b2500_proxy_port: "1890"
+
 external_components:
-  - source: github://tomquist/esphome-b2500
+  - source: github://tomquist/esphome-b2500@3edfcfe09b9f8d55752a474e69eb2d0a0c619868
+    refresh: never
     components: [b2500]
+
+# The driver's debug output includes the full WiFi/MQTT provisioning packets.
+logger:
+  level: INFO
+
+button:
+  - platform: restart
+    name: "Restart ESP Gateway"
+    entity_category: config
 
 esp32_ble_tracker:
   scan_parameters:
